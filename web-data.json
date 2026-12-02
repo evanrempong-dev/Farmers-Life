@@ -1,14 +1,14 @@
 {
   "botName": "Farmers Life",
   "botOnline": true,
-  "updatedAt": "2026-12-02T10:08:10.253Z",
+  "updatedAt": "2026-12-02T10:19:07.668Z",
   "economy": {
     "dailyMissionGold": 3,
     "achievementGold": 5,
     "currencySymbol": "c",
     "goldSymbol": "g"
   },
-  "totalPlayers": 39,
+  "totalPlayers": 40,
   "featuredPlayers": [
     {
       "name": "Ihsan",
